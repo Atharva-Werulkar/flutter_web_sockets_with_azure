@@ -1,0 +1,34 @@
+name: flutter_web_sockets
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^3.0.3
+  speech_to_text: ^7.3.0
+  flutter_tts: ^4.2.3
+  permission_handler: ^11.3.1
+  # Audio recording packages
+  record: ^6.1.1
+  path_provider: ^2.1.5
+  # OpenAI integration (commented out - replaced with Azure STT)
+  # dart_openai: ^5.1.0
+  # Azure Speech Recognition
+  # azure_speech_recognition_null_safety: ^0.9.6
+  azure_speech_recognition_null_safety_fix: ^1.0.2
+  # Audio playback
+  audioplayers: ^6.5.1
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
